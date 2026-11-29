@@ -5,13 +5,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/yellow-lights-between-trees-hvrpOmuMrAI"><img width="720" src="https://images.unsplash.com/photo-1500673922987-e212871fec22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU4NDU2MjB8&ixlib=rb-4.1.0&q=80&w=1080" alt="yellow lights between trees"></a>
+  <a href="https://unsplash.com/photos/forest-trees-jFCViYFYcus"><img width="720" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MzIwMjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="forest trees"></a>
 
-  <em>"yellow lights between trees"</em>
+  <em>"forest trees"</em>
 
-  <em>"Golden forest pathway"</em>
+  <em>"Beautiful woodland path"</em>
 
-  Photo by Johannes Plenio on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/jplenio) / [portfolio](http://www.coolfreepix.com)
+  Photo by Lukasz Szmigiel on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/lukasz.szmigiel) / [portfolio](https://photo.szmigiel.design/)
 
   Taken at Unknown • 
 
@@ -22,10 +22,10 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | ILCE-7 |
-| Exposure Time | 0.7 |
-| Aperture | 13.0 |
-| Focal Length | 104.0 |
+| Camera Model | Canon EOS 7D |
+| Exposure Time | 1/4 |
+| Aperture | 8.0 |
+| Focal Length | 85.0 |
 | ISO | 100 |
 | Location | Unknown (null) |
 | Coordinates | Latitude null, Longitude null |
