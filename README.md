@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/annapurna-peaks-under-stars-in-nepal-v7daTKlZzaw"><img width="720" src="https://images.unsplash.com/photo-1485470733090-0aae1788d5af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxMDQ4MzR8&ixlib=rb-4.1.0&q=80&w=1080" alt="Snow-capped peaks of the Annapurna range under a starry night sky in Nepal"></a>
+  <a href="https://unsplash.com/photos/birds-eye-view-photography-of-trees-and-body-of-water-mawU2PoJWfU"><img width="720" src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxOTEyMjR8&ixlib=rb-4.1.0&q=80&w=1080" alt="bird's eye view photography of trees and body of water"></a>
 
-  <em>"Snow-capped peaks of the Annapurna range under a starry night sky in Nepal"</em>
+  <em>"bird's eye view photography of trees and body of water"</em>
 
-  <em>"Taken from the top of Poon Hill before sun rise"</em>
+  <em>"Blue lake and green shore"</em>
 
-  Photo by Daniel Leone on [unsplash.com](https://unsplash.com/) • [portfolio](https://danielleone.com)
+  Photo by Andreas Gücklhorn on [unsplash.com](https://unsplash.com/) • [portfolio](https://guecklhorn.com/) / [Twitter](https://twitter.com/guecklhorn)
 
-  Taken at Poon Hill, Ghode Pani, Nepal • [Google Maps](https://www.google.com/maps/search/?api=1&query=28.4004787,83.6940737)
+  Taken at Lake Brienz, Switzerland • [Google Maps](https://www.google.com/maps/search/?api=1&query=46.7267426,7.96747289999996)
 
   ---
 
@@ -27,8 +27,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 | Aperture | null |
 | Focal Length | null |
 | ISO | null |
-| Location | Poon Hill, Ghode Pani, Nepal (Nepal) |
-| Coordinates | Latitude 28.4004787, Longitude 83.6940737 |
+| Location | Lake Brienz, Switzerland (Switzerland) |
+| Coordinates | Latitude 46.7267426, Longitude 7.96747289999996 |
 
 ### Map
 
@@ -41,8 +41,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "properties": {},
                     "geometry": {
                         "coordinates": [
-                            83.6940737,
-                            28.4004787
+                            7.96747289999996,
+                            46.7267426
                         ],
                         "type": "Point"
                     },
@@ -54,24 +54,24 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "geometry": {
                         "coordinates": [
                             [
-                                83.9940737,
-                                28.7004787
+                                8.26747289999996,
+                                47.0267426
                             ],
                             [
-                                83.9940737,
-                                28.1004787
+                                8.26747289999996,
+                                46.426742600000004
                             ],
                             [
-                                83.3940737,
-                                28.1004787
+                                7.66747289999996,
+                                46.426742600000004
                             ],
                             [
-                                83.3940737,
-                                28.7004787
+                                7.66747289999996,
+                                47.0267426
                             ],
                             [
-                                83.9940737,
-                                28.7004787
+                                8.26747289999996,
+                                47.0267426
                             ]
                         ],
                         "type": "LineString"
