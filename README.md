@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/birds-eye-view-photography-of-trees-and-body-of-water-mawU2PoJWfU"><img width="720" src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYxOTEyMjR8&ixlib=rb-4.1.0&q=80&w=1080" alt="bird's eye view photography of trees and body of water"></a>
+  <a href="https://unsplash.com/photos/scenery-of-mountain-canyon-WeYamle9fDM"><img width="720" src="https://images.unsplash.com/photo-1479030160180-b1860951d696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYyNzc2MzJ8&ixlib=rb-4.1.0&q=80&w=1080" alt="scenery of mountain canyon"></a>
 
-  <em>"bird's eye view photography of trees and body of water"</em>
+  <em>"scenery of mountain canyon"</em>
 
-  <em>"Blue lake and green shore"</em>
+  <em>""</em>
 
-  Photo by Andreas Gücklhorn on [unsplash.com](https://unsplash.com/) • [portfolio](https://guecklhorn.com/) / [Twitter](https://twitter.com/guecklhorn)
+  Photo by Ashim D’Silva on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/randomlies) / [portfolio](https://ashim.myportfolio.com/)
 
-  Taken at Lake Brienz, Switzerland • [Google Maps](https://www.google.com/maps/search/?api=1&query=46.7267426,7.96747289999996)
+  Taken at Lower Antelope Canyon, Page, United States • [Google Maps](https://www.google.com/maps/search/?api=1&query=36.903128,-111.4132503)
 
   ---
 
@@ -22,13 +22,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | null |
-| Exposure Time | null |
-| Aperture | null |
-| Focal Length | null |
-| ISO | null |
-| Location | Lake Brienz, Switzerland (Switzerland) |
-| Coordinates | Latitude 46.7267426, Longitude 7.96747289999996 |
+| Camera Model | X100T |
+| Exposure Time | 1/450 |
+| Aperture | 2.0 |
+| Focal Length | 23.0 |
+| ISO | 400 |
+| Location | Lower Antelope Canyon, Page, United States (United States) |
+| Coordinates | Latitude 36.903128, Longitude -111.4132503 |
 
 ### Map
 
@@ -41,8 +41,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "properties": {},
                     "geometry": {
                         "coordinates": [
-                            7.96747289999996,
-                            46.7267426
+                            -111.4132503,
+                            36.903128
                         ],
                         "type": "Point"
                     },
@@ -54,24 +54,24 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "geometry": {
                         "coordinates": [
                             [
-                                8.26747289999996,
-                                47.0267426
+                                -111.1132503,
+                                37.203128
                             ],
                             [
-                                8.26747289999996,
-                                46.426742600000004
+                                -111.1132503,
+                                36.603128000000005
                             ],
                             [
-                                7.66747289999996,
-                                46.426742600000004
+                                -111.7132503,
+                                36.603128000000005
                             ],
                             [
-                                7.66747289999996,
-                                47.0267426
+                                -111.7132503,
+                                37.203128
                             ],
                             [
-                                8.26747289999996,
-                                47.0267426
+                                -111.1132503,
+                                37.203128
                             ]
                         ],
                         "type": "LineString"
