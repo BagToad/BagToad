@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/brown-mountains-under-blue-sky-4wzRuAb-KWs"><img width="720" src="https://images.unsplash.com/photo-1502790671504-542ad42d5189?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTYzNjQwMTh8&ixlib=rb-4.1.0&q=80&w=1080" alt="brown mountains under blue sky"></a>
+  <a href="https://unsplash.com/photos/black-sailing-boat-digital-wallpaper-DKix6Un55mw"><img width="720" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0NTA0MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="black sailing boat digital wallpaper"></a>
 
-  <em>"brown mountains under blue sky"</em>
+  <em>"black sailing boat digital wallpaper"</em>
 
-  <em>"Look up"</em>
+  <em>"Star reflection"</em>
 
-  Photo by Mohammad Alizade on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/mohamad.a.z) / [portfolio](http://mohamadaz.com/)
+  Photo by Johannes Plenio on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/jplenio) / [portfolio](http://www.coolfreepix.com)
 
-  Taken at Mashhad, Iran • [Google Maps](https://www.google.com/maps/search/?api=1&query=36.2604623,59.6167548999999)
+  Taken at Unknown • 
 
   ---
 
@@ -22,64 +22,17 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | NIKON D5300 |
+| Camera Model | ILCE-7M2 |
 | Exposure Time | 30 |
-| Aperture | 3.5 |
-| Focal Length | 18.0 |
-| ISO | 200 |
-| Location | Mashhad, Iran (Iran) |
-| Coordinates | Latitude 36.2604623, Longitude 59.6167548999999 |
+| Aperture | 4.5 |
+| Focal Length | 12.0 |
+| ISO | 3200 |
+| Location | Unknown (null) |
+| Coordinates | Latitude null, Longitude null |
 
 ### Map
 
-```geojson
-        {
-            "type": "FeatureCollection",
-            "features": [
-                {
-                    "type": "Feature",
-                    "properties": {},
-                    "geometry": {
-                        "coordinates": [
-                            59.6167548999999,
-                            36.2604623
-                        ],
-                        "type": "Point"
-                    },
-                    "id": 1
-                },
-                {
-                    "type": "Feature",
-                    "properties": {},
-                    "geometry": {
-                        "coordinates": [
-                            [
-                                59.916754899999894,
-                                36.5604623
-                            ],
-                            [
-                                59.916754899999894,
-                                35.9604623
-                            ],
-                            [
-                                59.3167548999999,
-                                35.9604623
-                            ],
-                            [
-                                59.3167548999999,
-                                36.5604623
-                            ],
-                            [
-                                59.916754899999894,
-                                36.5604623
-                            ]
-                        ],
-                        "type": "LineString"
-                    }
-                }
-            ]
-        }
-```
+Map unavailable
 
 </details>
 
