@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/black-sailing-boat-digital-wallpaper-DKix6Un55mw"><img width="720" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY2MjMyMjZ8&ixlib=rb-4.1.0&q=80&w=1080" alt="black sailing boat digital wallpaper"></a>
+  <a href="https://unsplash.com/photos/winding-road-in-tuscany-hills-r9RW20TrQ0Y"><img width="720" src="https://images.unsplash.com/photo-1518098268026-4e89f1a2cd8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY3MDk2MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="A winding road lined with cypress trees in the rolling hills of Tuscany, Italy"></a>
 
-  <em>"black sailing boat digital wallpaper"</em>
+  <em>"A winding road lined with cypress trees in the rolling hills of Tuscany, Italy"</em>
 
-  <em>"Star reflection"</em>
+  <em>"Amazing Sunset in Tuscany"</em>
 
-  Photo by Johannes Plenio on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/jplenio) / [portfolio](http://www.coolfreepix.com)
+  Photo by Luca Micheli on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/lucamicheliphoto) / [portfolio](https://onlyroadtrips.com/?utm_source=unsplash) / [Twitter](https://twitter.com/ilucamicheli)
 
-  Taken at Unknown • 
+  Taken at San Quirico d'Orcia, Italy • [Google Maps](https://www.google.com/maps/search/?api=1&query=43.0581804,11.6060636)
 
   ---
 
@@ -22,17 +22,64 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | ILCE-7M2 |
-| Exposure Time | 30 |
-| Aperture | 4.5 |
-| Focal Length | 12.0 |
-| ISO | 3200 |
-| Location | Unknown (null) |
-| Coordinates | Latitude null, Longitude null |
+| Camera Model | FC6310 |
+| Exposure Time | 1/160 |
+| Aperture | 3.5 |
+| Focal Length | 8.8 |
+| ISO | 100 |
+| Location | San Quirico d'Orcia, Italy (Italy) |
+| Coordinates | Latitude 43.0581804, Longitude 11.6060636 |
 
 ### Map
 
-Map unavailable
+```geojson
+        {
+            "type": "FeatureCollection",
+            "features": [
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            11.6060636,
+                            43.0581804
+                        ],
+                        "type": "Point"
+                    },
+                    "id": 1
+                },
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            [
+                                11.906063600000001,
+                                43.358180399999995
+                            ],
+                            [
+                                11.906063600000001,
+                                42.7581804
+                            ],
+                            [
+                                11.3060636,
+                                42.7581804
+                            ],
+                            [
+                                11.3060636,
+                                43.358180399999995
+                            ],
+                            [
+                                11.906063600000001,
+                                43.358180399999995
+                            ]
+                        ],
+                        "type": "LineString"
+                    }
+                }
+            ]
+        }
+```
 
 </details>
 
