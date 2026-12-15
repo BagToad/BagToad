@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/the-sun-is-setting-over-the-mountains-in-the-desert-9hWJs7iblh8"><img width="720" src="https://images.unsplash.com/photo-1682685797365-41f45b562c0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcyMjgwMjN8&ixlib=rb-4.1.0&q=80&w=1080" alt="the sun is setting over the mountains in the desert"></a>
+  <a href="https://unsplash.com/photos/mountains-covered-with-fogs-gdE-5Oui1Y0"><img width="720" src="https://images.unsplash.com/photo-1508108712903-49b7ef9b1df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMTQ0MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="mountains covered with fogs"></a>
 
-  <em>"the sun is setting over the mountains in the desert"</em>
+  <em>"mountains covered with fogs"</em>
 
-  <em>"Sunset across the coastal lowlands granitic sand plains, Nature Reserve – NEOM, Saudi Arabia | The NEOM Nature Reserve region is being designed to deliver protection and restoration of biodiversity across 95% of NEOM."</em>
+  <em>""</em>
 
-  Photo by NEOM on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/discoverneom) / [portfolio](http://www.neom.com) / [Twitter](https://twitter.com/neom)
+  Photo by Alessio Soggetti on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/asoggetti) / [portfolio](https://asoggetti.it) / [Twitter](https://twitter.com/asoggetti)
 
-  Taken at Nature Reserve - NEOM, Saudi Arabia • 
+  Taken at Pian delle Betulle, Italy • [Google Maps](https://www.google.com/maps/search/?api=1&query=46.0287224,9.39993030000005)
 
   ---
 
@@ -22,17 +22,64 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | null |
-| Exposure Time | null |
-| Aperture | null |
-| Focal Length | 0.0 |
-| ISO | null |
-| Location | Nature Reserve - NEOM, Saudi Arabia (null) |
-| Coordinates | Latitude 0, Longitude 0 |
+| Camera Model | NIKON D750 |
+| Exposure Time | 1/1250 |
+| Aperture | 9 |
+| Focal Length | 170 |
+| ISO | 200 |
+| Location | Pian delle Betulle, Italy (Italy) |
+| Coordinates | Latitude 46.0287224, Longitude 9.39993030000005 |
 
 ### Map
 
-Map unavailable
+```geojson
+        {
+            "type": "FeatureCollection",
+            "features": [
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            9.39993030000005,
+                            46.0287224
+                        ],
+                        "type": "Point"
+                    },
+                    "id": 1
+                },
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            [
+                                9.69993030000005,
+                                46.3287224
+                            ],
+                            [
+                                9.69993030000005,
+                                45.7287224
+                            ],
+                            [
+                                9.099930300000048,
+                                45.7287224
+                            ],
+                            [
+                                9.099930300000048,
+                                46.3287224
+                            ],
+                            [
+                                9.69993030000005,
+                                46.3287224
+                            ]
+                        ],
+                        "type": "LineString"
+                    }
+                }
+            ]
+        }
+```
 
 </details>
 
