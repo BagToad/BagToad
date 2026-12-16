@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/mountains-covered-with-fogs-gdE-5Oui1Y0"><img width="720" src="https://images.unsplash.com/photo-1508108712903-49b7ef9b1df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMTQ0MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="mountains covered with fogs"></a>
+  <a href="https://unsplash.com/photos/waves-of-body-of-water-splashing-on-sand-mBQIfKlvowM"><img width="720" src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0MDA4MTR8&ixlib=rb-4.1.0&q=80&w=1080" alt="waves of body of water splashing on sand"></a>
 
-  <em>"mountains covered with fogs"</em>
+  <em>"waves of body of water splashing on sand"</em>
 
   <em>""</em>
 
-  Photo by Alessio Soggetti on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/asoggetti) / [portfolio](https://asoggetti.it) / [Twitter](https://twitter.com/asoggetti)
+  Photo by Quino Al on [unsplash.com](https://unsplash.com/) • [Twitter](https://twitter.com/Quinoal)
 
-  Taken at Pian delle Betulle, Italy • [Google Maps](https://www.google.com/maps/search/?api=1&query=46.0287224,9.39993030000005)
+  Taken at Playa de la Misericordia, Spain • [Google Maps](https://www.google.com/maps/search/?api=1&query=36.6900708700715,-4.44082829917522)
 
   ---
 
@@ -22,13 +22,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | NIKON D750 |
-| Exposure Time | 1/1250 |
-| Aperture | 9 |
-| Focal Length | 170 |
-| ISO | 200 |
-| Location | Pian delle Betulle, Italy (Italy) |
-| Coordinates | Latitude 46.0287224, Longitude 9.39993030000005 |
+| Camera Model | null |
+| Exposure Time | null |
+| Aperture | null |
+| Focal Length | null |
+| ISO | null |
+| Location | Playa de la Misericordia, Spain (Spain) |
+| Coordinates | Latitude 36.6900708700715, Longitude -4.44082829917522 |
 
 ### Map
 
@@ -41,8 +41,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "properties": {},
                     "geometry": {
                         "coordinates": [
-                            9.39993030000005,
-                            46.0287224
+                            -4.44082829917522,
+                            36.6900708700715
                         ],
                         "type": "Point"
                     },
@@ -54,24 +54,24 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "geometry": {
                         "coordinates": [
                             [
-                                9.69993030000005,
-                                46.3287224
+                                -4.1408282991752206,
+                                36.9900708700715
                             ],
                             [
-                                9.69993030000005,
-                                45.7287224
+                                -4.1408282991752206,
+                                36.390070870071504
                             ],
                             [
-                                9.099930300000048,
-                                45.7287224
+                                -4.74082829917522,
+                                36.390070870071504
                             ],
                             [
-                                9.099930300000048,
-                                46.3287224
+                                -4.74082829917522,
+                                36.9900708700715
                             ],
                             [
-                                9.69993030000005,
-                                46.3287224
+                                -4.1408282991752206,
+                                36.9900708700715
                             ]
                         ],
                         "type": "LineString"
