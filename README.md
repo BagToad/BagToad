@@ -5,7 +5,7 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/yellow-lights-between-trees-hvrpOmuMrAI"><img width="720" src="https://images.unsplash.com/photo-1500673922987-e212871fec22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0ODcyMTh8&ixlib=rb-4.1.0&q=80&w=1080" alt="yellow lights between trees"></a>
+  <a href="https://unsplash.com/photos/yellow-lights-between-trees-hvrpOmuMrAI"><img width="720" src="https://images.unsplash.com/photo-1500673922987-e212871fec22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NzM2MjB8&ixlib=rb-4.1.0&q=80&w=1080" alt="yellow lights between trees"></a>
 
   <em>"yellow lights between trees"</em>
 
