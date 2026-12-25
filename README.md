@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/a-desert-landscape-with-rocks-and-sand-THlO6Mkf5uI"><img width="720" src="https://images.unsplash.com/photo-1682687220499-d9c06b872eee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwOTIwMjN8&ixlib=rb-4.1.0&q=80&w=1080" alt="a desert landscape with rocks and sand"></a>
+  <a href="https://unsplash.com/photos/green-leafed-tree-near-withered-grass-a7IVuJwYjp8"><img width="720" src="https://images.unsplash.com/uploads/1411400493228e06a6315/ad711a20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNzg0MTh8&ixlib=rb-4.1.0&q=80&w=1080" alt="green leafed tree near withered grass"></a>
 
-  <em>"a desert landscape with rocks and sand"</em>
+  <em>"green leafed tree near withered grass"</em>
 
-  <em>"Sandstone plateau, Hisma Desert – NEOM, Saudi Arabia | The NEOM Nature Reserve region is being designed to deliver protection and restoration of biodiversity across 95% of NEOM."</em>
+  <em>""</em>
 
-  Photo by NEOM on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/discoverneom) / [portfolio](http://www.neom.com) / [Twitter](https://twitter.com/neom)
+  Photo by Rodion Kutsaiev on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/Frostroomhead) / [Twitter](https://twitter.com/Frostroomhead)
 
-  Taken at Hisma Desert –  NEOM, Saudi Arabia • 
+  Taken at Unknown • 
 
   ---
 
@@ -22,13 +22,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | null |
-| Exposure Time | null |
-| Aperture | null |
-| Focal Length | 0.0 |
-| ISO | null |
-| Location | Hisma Desert –  NEOM, Saudi Arabia (null) |
-| Coordinates | Latitude 0, Longitude 0 |
+| Camera Model | NIKON D5200 |
+| Exposure Time | 1/500 |
+| Aperture | 3.5 |
+| Focal Length | 18.0 |
+| ISO | 100 |
+| Location | Unknown (null) |
+| Coordinates | Latitude null, Longitude null |
 
 ### Map
 
