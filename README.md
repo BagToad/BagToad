@@ -5,13 +5,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/calm-lake-surrounded-by-trees-near-mountain-range-Uszp5Gkg0AI"><img width="720" src="https://images.unsplash.com/photo-1413752362258-7af2a667b590?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNjQ4MjN8&ixlib=rb-4.1.0&q=80&w=1080" alt="calm lake surrounded by trees near mountain range"></a>
+  <a href="https://unsplash.com/photos/mountain-covered-with-green-trees-qfmd9bu7IgA"><img width="720" src="https://images.unsplash.com/37/IHLjdHdzSvi0rgUMMlSK_TE3_0286.jpg?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNTEyMTl8&ixlib=rb-4.1.0&q=80&w=1080" alt="mountain covered with green trees"></a>
 
-  <em>"calm lake surrounded by trees near mountain range"</em>
+  <em>"mountain covered with green trees"</em>
 
-  <em>"You can support me via Paypal: http://paypal.me/dreamypixel"</em>
+  <em>"Fog over woody hills"</em>
 
-  Photo by Ales Krivec on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/dreamypixels) / [portfolio](http://dreamypixel.com)
+  Photo by FORREST CAVALE on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/forfie) / [portfolio](http://www.cavale.io/) / [Twitter](https://twitter.com/CavaleCreative)
 
   Taken at Unknown • 
 
@@ -22,10 +22,10 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | NIKON D7000 |
-| Exposure Time | 1/160 |
-| Aperture | 6.3 |
-| Focal Length | 14.0 |
+| Camera Model | NIKON D600 |
+| Exposure Time | 1/640 |
+| Aperture | 5.6 |
+| Focal Length | 35.0 |
 | ISO | 100 |
 | Location | Unknown (null) |
 | Coordinates | Latitude null, Longitude null |
