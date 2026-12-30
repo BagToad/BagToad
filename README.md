@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/waves-of-body-of-water-splashing-on-sand-mBQIfKlvowM"><img width="720" src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MjQwMzh8&ixlib=rb-4.1.0&q=80&w=1080" alt="waves of body of water splashing on sand"></a>
+  <a href="https://unsplash.com/photos/orange-petaled-flowers-koy6FlCCy5s"><img width="720" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MTA0MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="orange petaled flowers"></a>
 
-  <em>"waves of body of water splashing on sand"</em>
+  <em>"orange petaled flowers"</em>
 
-  <em>""</em>
+  <em>"California blooming like crazy after months of non-stop rains. Even deserts are covered with juicy bright flowers. The photo was made on Diamond Valley Lake a few days ago."</em>
 
-  Photo by Quino Al on [unsplash.com](https://unsplash.com/) • [Twitter](https://twitter.com/Quinoal)
+  Photo by Sergey Shmidt on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/monstercritic) / [portfolio](http://shmidt.co) / [Twitter](https://twitter.com/monstercritic)
 
-  Taken at Playa de la Misericordia, Spain • [Google Maps](https://www.google.com/maps/search/?api=1&query=36.6900708700715,-4.44082829917522)
+  Taken at Diamond Valley Lake, United States • [Google Maps](https://www.google.com/maps/search/?api=1&query=33.702679446692,-117.010282939209)
 
   ---
 
@@ -22,13 +22,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | null |
-| Exposure Time | null |
-| Aperture | null |
-| Focal Length | null |
-| ISO | null |
-| Location | Playa de la Misericordia, Spain (Spain) |
-| Coordinates | Latitude 36.6900708700715, Longitude -4.44082829917522 |
+| Camera Model | ILCE-7RM2 |
+| Exposure Time | 1/800 |
+| Aperture | 5.6 |
+| Focal Length | 55.0 |
+| ISO | 100 |
+| Location | Diamond Valley Lake, United States (United States) |
+| Coordinates | Latitude 33.702679446692, Longitude -117.010282939209 |
 
 ### Map
 
@@ -41,8 +41,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "properties": {},
                     "geometry": {
                         "coordinates": [
-                            -4.44082829917522,
-                            36.6900708700715
+                            -117.010282939209,
+                            33.702679446692
                         ],
                         "type": "Point"
                     },
@@ -54,24 +54,24 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "geometry": {
                         "coordinates": [
                             [
-                                -4.1408282991752206,
-                                36.9900708700715
+                                -116.71028293920901,
+                                34.002679446692
                             ],
                             [
-                                -4.1408282991752206,
-                                36.390070870071504
+                                -116.71028293920901,
+                                33.402679446692005
                             ],
                             [
-                                -4.74082829917522,
-                                36.390070870071504
+                                -117.310282939209,
+                                33.402679446692005
                             ],
                             [
-                                -4.74082829917522,
-                                36.9900708700715
+                                -117.310282939209,
+                                34.002679446692
                             ],
                             [
-                                -4.1408282991752206,
-                                36.9900708700715
+                                -116.71028293920901,
+                                34.002679446692
                             ]
                         ],
                         "type": "LineString"
