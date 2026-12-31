@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/orange-petaled-flowers-koy6FlCCy5s"><img width="720" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2MTA0MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="orange petaled flowers"></a>
+  <a href="https://unsplash.com/photos/aerial-photography-of-flowers-at-daytime-TRhGEGdw-YY"><img width="720" src="https://images.unsplash.com/photo-1470240731273-7821a6eeb6bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2OTY4MjF8&ixlib=rb-4.1.0&q=80&w=1080" alt="aerial photography of flowers at daytime"></a>
 
-  <em>"orange petaled flowers"</em>
+  <em>"aerial photography of flowers at daytime"</em>
 
-  <em>"California blooming like crazy after months of non-stop rains. Even deserts are covered with juicy bright flowers. The photo was made on Diamond Valley Lake a few days ago."</em>
+  <em>""</em>
 
-  Photo by Sergey Shmidt on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/monstercritic) / [portfolio](http://shmidt.co) / [Twitter](https://twitter.com/monstercritic)
+  Photo by Joel Holland on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/joelkentholland) / [portfolio](https://www.harvesthosts.com) / [Twitter](https://twitter.com/joelkentholland)
 
-  Taken at Diamond Valley Lake, United States • [Google Maps](https://www.google.com/maps/search/?api=1&query=33.702679446692,-117.010282939209)
+  Taken at Shrine Pass Road, Red Cliff, United States • [Google Maps](https://www.google.com/maps/search/?api=1&query=39.5542104,-106.2820959)
 
   ---
 
@@ -22,13 +22,13 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | ILCE-7RM2 |
-| Exposure Time | 1/800 |
-| Aperture | 5.6 |
-| Focal Length | 55.0 |
+| Camera Model | Canon EOS 5D Mark III |
+| Exposure Time | 1/6 |
+| Aperture | 11.0 |
+| Focal Length | 16.0 |
 | ISO | 100 |
-| Location | Diamond Valley Lake, United States (United States) |
-| Coordinates | Latitude 33.702679446692, Longitude -117.010282939209 |
+| Location | Shrine Pass Road, Red Cliff, United States (United States) |
+| Coordinates | Latitude 39.5542104, Longitude -106.2820959 |
 
 ### Map
 
@@ -41,8 +41,8 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "properties": {},
                     "geometry": {
                         "coordinates": [
-                            -117.010282939209,
-                            33.702679446692
+                            -106.2820959,
+                            39.5542104
                         ],
                         "type": "Point"
                     },
@@ -54,24 +54,24 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
                     "geometry": {
                         "coordinates": [
                             [
-                                -116.71028293920901,
-                                34.002679446692
+                                -105.9820959,
+                                39.8542104
                             ],
                             [
-                                -116.71028293920901,
-                                33.402679446692005
+                                -105.9820959,
+                                39.254210400000005
                             ],
                             [
-                                -117.310282939209,
-                                33.402679446692005
+                                -106.5820959,
+                                39.254210400000005
                             ],
                             [
-                                -117.310282939209,
-                                34.002679446692
+                                -106.5820959,
+                                39.8542104
                             ],
                             [
-                                -116.71028293920901,
-                                34.002679446692
+                                -105.9820959,
+                                39.8542104
                             ]
                         ],
                         "type": "LineString"
