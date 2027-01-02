@@ -5,15 +5,15 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 ## Photo of the day
 
-  <a href="https://unsplash.com/photos/granite-cliffs-and-waterfall-in-yosemite-M6XC789HLe8"><img width="720" src="https://images.unsplash.com/photo-1498429089284-41f8cf3ffd39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3ODMyMTd8&ixlib=rb-4.1.0&q=80&w=1080" alt="Snow-dusted granite cliffs and a waterfall above a forest in Yosemite National Park"></a>
+  <a href="https://unsplash.com/photos/landscape-photography-of-lake-and-mountain-73F4pKoUkM0"><img width="720" src="https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w1NTI0NDl8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4Njk2MTN8&ixlib=rb-4.1.0&q=80&w=1080" alt="landscape photography of lake and mountain"></a>
 
-  <em>"Snow-dusted granite cliffs and a waterfall above a forest in Yosemite National Park"</em>
+  <em>"landscape photography of lake and mountain"</em>
 
-  <em>"I think the best time to visit Yosemite is February. There is still some snow around the valley. The trees and the snow shine mystically because of the sun rays through the patchy clouds. Certainly a sight to behold. Yosemite National Park"</em>
+  <em>""</em>
 
-  Photo by Aniket Deole on [unsplash.com](https://unsplash.com/) • [portfolio](http://aniket.foo)
+  Photo by Tobias Keller on [unsplash.com](https://unsplash.com/) • [Instagram](https://instagram.com/kellertobs) / [portfolio](https://displate.com/KellerPhotography?art=68e0e9030441e) / [Twitter](https://twitter.com/tokeller)
 
-  Taken at Tunnel View, United States • 
+  Taken at Lake Tekapo, New Zealand • [Google Maps](https://www.google.com/maps/search/?api=1&query=-43.9874318732414,170.463728526465)
 
   ---
 
@@ -22,17 +22,64 @@ Software Engineer @ GitHub maintaining the [GitHub CLI](https://github.com/cli/c
 
 | Parameter | Value |
 | --- | --- |
-| Camera Model | ILCE-7RM2 |
-| Exposure Time | 1/80 |
-| Aperture | 8 |
-| Focal Length | 41.0 |
-| ISO | 200 |
-| Location | Tunnel View, United States (null) |
-| Coordinates | Latitude 0, Longitude 0 |
+| Camera Model | Canon EOS 600D |
+| Exposure Time | 1/125 |
+| Aperture | 6.3 |
+| Focal Length | 55.0 |
+| ISO | 100 |
+| Location | Lake Tekapo, New Zealand (New Zealand) |
+| Coordinates | Latitude -43.9874318732414, Longitude 170.463728526465 |
 
 ### Map
 
-Map unavailable
+```geojson
+        {
+            "type": "FeatureCollection",
+            "features": [
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            170.463728526465,
+                            -43.9874318732414
+                        ],
+                        "type": "Point"
+                    },
+                    "id": 1
+                },
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": {
+                        "coordinates": [
+                            [
+                                170.763728526465,
+                                -43.6874318732414
+                            ],
+                            [
+                                170.763728526465,
+                                -44.287431873241395
+                            ],
+                            [
+                                170.16372852646498,
+                                -44.287431873241395
+                            ],
+                            [
+                                170.16372852646498,
+                                -43.6874318732414
+                            ],
+                            [
+                                170.763728526465,
+                                -43.6874318732414
+                            ]
+                        ],
+                        "type": "LineString"
+                    }
+                }
+            ]
+        }
+```
 
 </details>
 
